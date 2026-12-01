@@ -356,7 +356,7 @@ legend{padding:0;font-size:14px;color:var(--muted);font-weight:500;margin-bottom
 #fpKnob{position:absolute;left:50%;top:50%;width:54px;height:54px;margin:-27px;border-radius:50%;background:rgba(255,201,51,.92);box-shadow:0 2px 10px rgba(0,0,0,.4)}
 .fp-hint{position:absolute;left:50%;bottom:calc(172px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);width:max-content;max-width:88%;padding:9px 14px;border-radius:16px;background:rgba(10,20,36,.75);font-size:13px;text-align:center;transition:opacity .6s;pointer-events:none}
 .fp .info3d{top:calc(68px + env(safe-area-inset-top,0px));bottom:auto;left:12px;right:12px;max-width:420px;margin:0 auto;color:var(--ink);z-index:5}
-</style>
+.credit{text-align:center;font:400 11px/1 var(--font-b);letter-spacing:.05em;color:color-mix(in srgb,var(--muted) 62%,transparent);padding:20px 0 28px;user-select:none}</style>
 
 </head>
 <body>
@@ -554,6 +554,7 @@ legend{padding:0;font-size:14px;color:var(--muted);font-weight:500;margin-bottom
   <div id="fpHint" class="fp-hint">Joystick atau WASD untuk jalan. Seret layar untuk menoleh. Ketuk alat untuk detailnya.</div>
   <div id="fpJoy"><div id="fpKnob"></div></div>
 </div>
+<div class="credit">Deployed by Arlando</div>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
 <script>
 (function(){
